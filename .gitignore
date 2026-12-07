@@ -1,0 +1,52 @@
+# Secrets & local environment (NEVER commit)
+.env
+.env.local
+.env.*.local
+backend/.env
+backend/.env.*
+frontend/.env
+frontend/.env.*
+*.key
+*.pem
+
+# Python
+**/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+backend/.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# SQLite / runtime databases, WAL/SHM & temporary preview files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+*.url.json
+backend/data/*.db*
+backend/data/*.sqlite
+backend/data/deep_workspace/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+playwright-report/
+test-results/
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
